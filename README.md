@@ -1,4 +1,6 @@
-WeatherSnap
+Trackzio Mobile Application Private Limited
+
+WeatherSnap 
 
 WeatherSnap is a modern Android weather reporting app built using Kotlin and Jetpack Compose. The app allows users to search cities, fetch live weather data, capture photos as evidence, and create local weather reports with notes.
 
